@@ -23,3 +23,15 @@
    ...
    fun:*rt*lang_start_internal*
 }
+{
+   rust_compiler_leak_error_on_panic_in_rt_optimized_again
+   Memcheck:Leak
+   match-leak-kinds: possible
+   fun:malloc
+   ...
+   fun:*thread*current*init_current*
+   ...
+   fun:*run_tests_console*
+   fun:*test_main_inner*
+   ...
+}
